@@ -260,6 +260,9 @@ export default function App() {
           <div className="mx-auto mt-5 inline-flex items-center gap-2 rounded-full bg-white/15 px-5 py-2 text-lg font-bold backdrop-blur">
             🎄 {daysLeft === 0 ? "It's Christmas Day!" : daysLeft === 1 ? 'Only 1 day until Christmas!' : `${daysLeft} days until Christmas!`}
           </div>
+          <a href="https://www.uspsoperationsanta.com" target="_blank" rel="noreferrer" className="mx-auto mt-3 block w-fit rounded-full bg-white/15 px-5 py-2 text-base font-bold text-white backdrop-blur hover:bg-white/25">
+            📬 Mail your printed letter by Dec 5 — USPS Operation Santa can answer it!
+          </a>
         </header>
 
         {/* Who is it for */}
@@ -527,7 +530,7 @@ export default function App() {
               ['Is SantaList free?', 'Yes! Picking toys, making your list, and printing your letter to Santa are all free. Premium is a one-time $2.99 that adds extra letter designs, unlimited custom wishes, and a Nice List certificate.'],
               ['Is my child\u2019s information safe?', 'Yes. Lists are saved only on this device in your browser. Nothing is sent to the internet, and no account is needed.'],
               ['How do I print the letter?', 'Tap "Print my letter" and your printer will print just the letter — not the toy pictures. You can also save it as a PDF from the print screen.'],
-              ['When should we send the letter to Santa?', 'Early December is best, so Santa and his elves have plenty of time!'],
+              ['When should we send the letter to Santa?', 'Early December is best, so Santa and his elves have plenty of time! If you would like a reply through USPS Operation Santa, mail the printed letter by December 5 — see uspsoperationsanta.com for how it works.'],
             ].map(([q, a]) => (
               <details key={q} className="rounded-2xl bg-white/10 p-4 backdrop-blur">
                 <summary className="cursor-pointer font-display font-semibold">{q}</summary>
